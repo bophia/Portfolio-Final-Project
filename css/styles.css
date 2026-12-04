@@ -45,6 +45,10 @@ video {
     display: none;
 }
 
+#menu-links {
+	display: block;
+}
+
 /* Navigation elements */
 .mobile-nav a {
 	color: #fff;
