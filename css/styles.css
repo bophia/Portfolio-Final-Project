@@ -209,7 +209,7 @@ footer {
 
 	.form-grid {
 		display: grid;
-		grid-template-columns: auto auto;
-		gap: 20px;
+		grid-template-columns: 1fr;
+		gap: 1.25rem;
 	}
 }
