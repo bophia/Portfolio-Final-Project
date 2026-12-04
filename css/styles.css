@@ -12,24 +12,25 @@ body, header, nav, ul, main, footer {
 /* Global typography and color properties */
 body {
 	padding: 20px;
-	/* Font specifications following Google Font guidelines*/
 	font-family: "Source Code Pro", monospace;
 	font-optical-sizing: auto;
 	font-weight: 400;
 	font-style: normal;
-	/* Color scheme */
 	color: #162757;
 	background-color: #dfe4f2;
 	border-color: #2c3f73;
 }
 
-/* Style rule for images */
+h1 {
+	text-align: center;
+}
+
+/* Media elements */
 img {
 	max-width: 100%;
 	display: block;
 }
 
-/* Style rule for videos */
 video {
 	width: 1000px;
 	max-width: 100%;
@@ -37,25 +38,14 @@ video {
 	border-radius: 10px;
 }
 
-/* Style rules for mobile viewport */
-
-/* Hide tab-desk class */
-.tab-desk, #menu-links {
-    display: none;
-}
-
-h1 {
-	text-align: center;
-}
-
 /* Navigation elements */
 .mobile-nav a {
-    color: #fff;
-    text-align: center;
-    font-size: 2em;
-    text-decoration: none;
-    padding: 3%;
-    display: block;
+	color: #fff;
+	text-align: center;
+	font-size: 2em;
+	text-decoration: none;
+	padding: 3%;
+	display: block;
 }
 
 nav ul {
@@ -72,9 +62,17 @@ nav a {
 	color: #01021c;
 }
 
-/* Style rules for form content */
+/* Layout grid */
+.grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.25rem;
+	padding: 1rem;
+}
+
+/* Form elements */
 #form {
-    text-align: center;
+	text-align: center;
 }
 
 fieldset, input {
@@ -99,90 +97,84 @@ form #submit {
 	font-size: 1em;
 }
 
-/* Style rules for table elements */
+/* Table elements */
 table {
 	box-sizing: border-box;
-    border-collapse: collapse;
-    margin: 0 auto;
+	border-collapse: collapse;
+	margin: 0 auto;
 	width: 1000px;
-    max-width: 100%;
+	max-width: 100%;
 }
 
 caption {
-    font-size: 1.5em;
-    font-weight: bold;
-    padding: 1%;
+	font-size: 1.5em;
+	font-weight: bold;
+	padding: 1%;
 	text-align: left;
 }
 
 th, td {
-    border: 1px solid #2c3f73;
-    padding: 2%;
-    }
+	border: 1px solid #2c3f73;
+	padding: 2%;
+}
 
 th {
-    background-color: #7389c7;
-    font-size: 1.15em;
+	background-color: #7389c7;
+	font-size: 1.15em;
 }
 
 tr:nth-of-type(odd) {
-    background-color: #a5b6e6;
+	background-color: #a5b6e6;
 }
 
 tr:nth-of-type(even) {
-    background-color: #8fa2d9;
+	background-color: #8fa2d9;
 }
 
-/* Style rules for footer content */
+/* Footer elements */
 footer {
-    text-align: center;
-    font-size: 0.8em;
-    clear: left;  
+	text-align: center;
+	font-size: 0.8em;
+	clear: left;
 }
 
-.grid {
-	display: grid;
-	grid-template-columns: 1fr;
-	gap: 1.25rem;
-	padding: 1rem;
+/* Mobile viewport helpers */
+.tab-desk, #menu-links {
+	display: none;
 }
 
 /* Media Query for Tablet Viewport */
 @media screen and (min-width: 550px), print {
-	/* Tablet Viewport: Show tab-desk class, hide mobile class */  
+	/* Tablet Viewport: Show tab-desk class, hide mobile class */ 
 	.tab-desk {
-    	display: block;
-	} 
-
-	.mobile, .mobile-nav {
-    	display: none;  
-	}
-
-	.grid {
-		display: grid;
-    	grid-template-columns: auto auto;
-    	grid-gap: 20px;
+		display: block;
 	}
 
 	span.tab-desk {
-    	display: inline;
+		display: inline;
 	}
 
-	/* Tablet Viewport: Style rule for form element */
+	.mobile, .mobile-nav {
+		display: none;
+	}
+
+	.grid {
+		grid-template-columns: auto auto;
+		gap: 20px;
+	}
+
 	form {
 		width: 70%;
-		margin: 0px auto
+		margin: 0 auto;
 	}
 }
 
-/*  Media Query for Desktop Viewport */
+/* Media Query for Desktop Viewport */
 @media screen and (min-width: 769px), print {
-	/* Desktop Viewport: Style rule for header */
 	header {
 		padding: 2%;
 	}
 
-	/* Desktop Viewport: Style rules for nav area */
 	nav li a {
 		padding: 0.5em 1.5em;
 	}
@@ -193,15 +185,13 @@ footer {
 	}
 
 	.grid {
-    	grid-template-columns: auto auto auto auto;
+		grid-template-columns: auto auto auto auto;
 	}
 
-	/* Desktop Viewport: Style rules for table element */
 	table {
 		width: 70%;
 	}
 
-	/* Desktop Viewport: Style rules for form elements */
 	.form-grid {
 		display: grid;
 		grid-template-columns: auto auto;
