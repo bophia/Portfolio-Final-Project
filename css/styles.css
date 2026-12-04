@@ -158,6 +158,12 @@ footer {
 	span.tab-desk {
     	display: inline;
 	}
+
+	/* Tablet Viewport: Style rule for form element */
+	form {
+		width: 70%;
+		margin: 0px auto
+	}
 }
 
 /*  Media Query for Desktop Viewport */
@@ -167,10 +173,29 @@ footer {
 		padding: 2%;
 	}
 
+	/* Desktop Viewport: Style rules for nav area */
+	nav li a {
+		padding: 0.5em 1.5em;
+	}
+
+	nav li a:hover {
+		color: #373684;
+		background-color: #e5e9fc;
+	}
+
 	.grid {
-		grid-template-columns: repeat(2, 1fr);
-		gap: 2.25rem;
-		max-width: 1200px;
-		margin: 0 auto;
+    	grid-template-columns: auto auto auto auto;
+	}
+
+	/* Desktop Viewport: Style rules for table element */
+	table {
+		width: 70%;
+	}
+
+	/* Desktop Viewport: Style rules for form elements */
+	.form-grid {
+		display: grid;
+		grid-template-columns: auto auto;
+		gap: 20px;
 	}
 }
