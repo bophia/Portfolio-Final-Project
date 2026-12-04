@@ -37,6 +37,13 @@ video {
 	border-radius: 10px;
 }
 
+/* Style rules for mobile viewport */
+
+/* Hide tab-desk class */
+.tab-desk, #menu-links {
+    display: none;
+}
+
 h1 {
 	text-align: center;
 }
@@ -143,9 +150,13 @@ footer {
 	}
 
 	.grid {
-		grid-template-columns: repeat(2, 1fr);
-		gap: 1.75rem;
-		padding: 2rem;
+		display: grid;
+    	grid-template-columns: auto auto;
+    	grid-gap: 20px;
+	}
+
+	span.tab-desk {
+    	display: inline;
 	}
 }
 
