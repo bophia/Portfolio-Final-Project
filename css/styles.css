@@ -38,6 +38,13 @@ video {
 	border-radius: 10px;
 }
 
+/* Style rules for mobile viewport */
+
+/* Hide tab-desk class */
+.tab-desk {
+    display: none;
+}
+
 /* Navigation elements */
 .mobile-nav a {
 	color: #fff;
@@ -136,11 +143,6 @@ footer {
 	text-align: center;
 	font-size: 0.8em;
 	clear: left;
-}
-
-/* Mobile viewport helpers */
-.tab-desk, #menu-links {
-	display: none;
 }
 
 /* Media Query for Tablet Viewport */
