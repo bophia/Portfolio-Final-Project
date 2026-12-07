@@ -32,7 +32,7 @@ h2 {
 	text-align: left;
 }
 
-/* Media elements */
+/* Style rules for media elements */
 img {
 	max-width: 100%;
 	height: auto;
@@ -62,15 +62,15 @@ video {
 	display: block;
 }
 
-/* Header elements */
+/* Style rules for header elements */
 .hero {
 	background: linear-gradient(90deg, #a5b6e6, #374878);
-	color: #ffffff;
+	color: #fff;
 	min-height: 220px
 	height: auto;
 }
 
-/* Navigation elements */
+/* Style rules for navigation elements */
 .mobile-nav a {
 	color: #fff;
 	text-align: center;
@@ -94,7 +94,7 @@ nav a {
 	color: #01021c;
 }
 
-/* Layout grid */
+/* Style rules for layout grid */
 .grid {
 	display: grid;
 	grid-template-columns: 1fr;
@@ -102,7 +102,11 @@ nav a {
 	padding: 1rem;
 }
 
-/* Form elements */
+aside {
+    text-shadow: 3px 3px 10px #8280cb;
+}
+
+/* Style rules for form elements */
 #form {
 	text-align: center;
 	box-sizing: border-box;
@@ -132,7 +136,7 @@ form #submit {
 	font-size: 1em;
 }
 
-/* Table elements */
+/* Style rules for table elements */
 table {
 	box-sizing: border-box;
 	border-collapse: collapse;
@@ -164,7 +168,7 @@ tr:nth-of-type(even) {
 	background-color: #8fa2d9;
 }
 
-/* Footer elements */
+/* Style rules for footer elements */
 footer {
 	text-align: center;
 	font-size: 0.8em;
@@ -187,6 +191,7 @@ footer {
 	}
 
 	.grid {
+		display: grid;
 		grid-template-columns: auto auto;
 		gap: 20px;
 	}
@@ -212,6 +217,9 @@ footer {
 		background-color: #7389c7;
 	}
 
+	aside {
+		grid-column: 1 / span 4;
+	
 	.grid {
 		grid-template-columns: auto auto auto auto;
 	}
@@ -223,7 +231,7 @@ footer {
 
 	.form-grid {
 		display: grid;
-		grid-template-columns: 1fr;
-		gap: 1.25rem;
+		grid-template-columns: auto auto;
+		gap: 20px;
 	}
 }
