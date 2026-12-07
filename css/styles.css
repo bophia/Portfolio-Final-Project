@@ -68,7 +68,7 @@ video {
 .hero {
 	background: linear-gradient(90deg, #a5b6e6, #374878);
 	color: #fff;
-	min-height: 150px;
+	min-height: 80px;
 	height: auto;
 }
 
@@ -206,6 +206,11 @@ footer {
 		display: none;
 	}
 
+	.hero {
+		min-height: 120px;
+		padding: 1rem;
+	}
+
 	.grid {
 		display: grid;
 		grid-template-columns: auto auto;
@@ -229,6 +234,11 @@ footer {
 	margin: 0;
 	padding: 0;
 	text-align: left;
+	}
+
+	.hero {
+		min-height: 150px;
+		padding: 2rem;
 	}
 
 	/* Style rules for navigation elements */
