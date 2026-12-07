@@ -267,7 +267,6 @@ footer {
 		display: grid;
 		grid-template-columns: auto auto;
 		gap: 20px;
-		align-items: start;
 	}
 
 	.form-grid #submit {
