@@ -109,7 +109,6 @@ aside {
 /* Style rules for form elements */
 #form {
 	text-align: center;
-	box-sizing: border-box;
 	max-width: 100%;
 }
 
@@ -138,7 +137,6 @@ form #submit {
 
 /* Style rules for table elements */
 table {
-	box-sizing: border-box;
 	border-collapse: collapse;
 	margin: 0 auto;
 }
