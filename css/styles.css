@@ -96,12 +96,21 @@ nav a {
 	color: #01021c;
 }
 
-/* Style rules for layout grid */
+/* Style rules for layout */
 .grid {
 	display: grid;
 	grid-template-columns: 1fr;
 	gap: 1.25rem;
 	padding: 1rem;
+}
+
+.center {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
 }
 
 aside {
