@@ -235,9 +235,15 @@ footer {
 		width: 70%;
 	}
 
+	#form form {
+		width: 70%;
+		margin: 0 auto;
+	}
+
 	.form-grid {
 		display: grid;
 		grid-template-columns: auto auto;
 		gap: 20px;
+		align-items: start;
 	}
 }
