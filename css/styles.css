@@ -265,4 +265,8 @@ footer {
 		gap: 20px;
 		align-items: start;
 	}
+
+	.form-grid #submit {
+		grid-column: 1 / -1;
+	}
 }
