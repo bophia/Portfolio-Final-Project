@@ -26,6 +26,12 @@ h1 {
 	text-shadow: 0 2px 4px rgba(22, 39, 87, 0.18);
 }
 
+h2 {
+	margin: 0;
+	padding: 0;
+	text-align: left;
+}
+
 /* Media elements */
 img {
 	max-width: 100%;
