@@ -117,6 +117,12 @@ aside {
 	margin-right: 0;
 }
 
+#form textarea {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+}
+
 fieldset, input {
 	margin-bottom: 2%;
 }
