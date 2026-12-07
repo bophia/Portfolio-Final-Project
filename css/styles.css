@@ -232,6 +232,11 @@ footer {
 	}
 
 	/* Style rules for navigation elements */
+	nav {
+		margin-top: 2rem;
+		margin-bottom: 2.5rem;
+	}
+	
 	nav li a {
 		padding: 0.5em 1.5em;
 	}
@@ -239,10 +244,6 @@ footer {
 	nav li a:hover {
 		color: #000;
 		background-color: #7389c7;
-	}
-
-	nav ul {
-		gap: 3.5rem;
 	}
 
 	/* Style rules for layout */
