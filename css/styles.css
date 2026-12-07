@@ -221,6 +221,7 @@ footer {
 
 /* Media Query for Desktop Viewport */
 @media screen and (min-width: 769px), print {
+	/* Style rules for header */
 	header {
 		padding: 2%;
 	}
@@ -244,16 +245,19 @@ footer {
 	nav ul {
 		gap: 3.5rem;
 	}
-	
+
+	/* Style rules for layout */
 	.grid {
 		grid-template-columns: auto auto auto auto;
 	}
 
+	/* Style rules for tables */
 	table {
 		margin: 0 auto;
 		width: 70%;
 	}
 
+	/* Style rules for forms */
 	#form form {
 		width: 70%;
 		margin: 0 auto;
