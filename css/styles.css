@@ -37,6 +37,7 @@ img {
 	max-width: 100%;
 	height: auto;
 	display: block;
+	box-shadow: 0 4px 12px rgba(22, 39, 87, 0.16);
 }
 
 video {
@@ -44,6 +45,7 @@ video {
 	max-width: 100%;
 	height: auto;
 	border-radius: 10px;
+	box-shadow: 0 6px 18px rgba(22, 39, 87, 0.2);
 }
 
 /* Style rule for box sizing applies to all elements */  
