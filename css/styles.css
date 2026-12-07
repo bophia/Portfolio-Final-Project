@@ -51,10 +51,8 @@ video {
 
 /* Header elements */
 .hero {
-  background:
-    radial-gradient(circle at top right, rgba(99, 102, 241, 0.28), transparent 55%),
-    linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  color: #f8fafc;
+  background: linear-gradient(90deg, #a5b6e6, #7389c7);
+  color: #ffffff;
 }
 
 /* Navigation elements */
