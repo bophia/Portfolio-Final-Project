@@ -111,7 +111,11 @@ aside {
 /* Style rules for form elements */
 #form {
 	text-align: center;
+	width: 100%;
 	max-width: 100%;
+	min-width: 0;
+	margin-left: 0;
+	margin-right: 0;
 }
 
 fieldset, input {
