@@ -221,10 +221,6 @@ footer {
 	nav ul {
 		gap: 3.5rem;
 	}
-
-	aside {
-		grid-column: 1 / span 4;
-	}
 	
 	.grid {
 		grid-template-columns: auto auto auto auto;
