@@ -53,8 +53,10 @@ video {
 
 /* Header elements */
 .hero {
-  background: linear-gradient(90deg, #a5b6e6, #7389c7);
-  color: #ffffff;
+	background: linear-gradient(90deg, #a5b6e6, #374878);
+	color: #ffffff;
+	min-height: 220px
+	height: auto;
 }
 
 /* Navigation elements */
@@ -196,7 +198,7 @@ footer {
 
 	nav li a:hover {
 		color: #373684;
-		background-color: #98a3d9;
+		background-color: #7389c7;
 	}
 
 	.grid {
