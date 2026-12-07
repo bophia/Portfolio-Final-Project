@@ -92,6 +92,7 @@ nav a {
 /* Form elements */
 #form {
 	text-align: center;
+	box-sizing: border-box;
 }
 
 fieldset, input {
