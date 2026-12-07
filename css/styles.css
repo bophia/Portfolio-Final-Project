@@ -68,7 +68,7 @@ video {
 .hero {
 	background: linear-gradient(90deg, #a5b6e6, #374878);
 	color: #fff;
-	min-height: 220px;
+	min-height: 150px;
 	height: auto;
 }
 
@@ -219,6 +219,7 @@ footer {
 
 	aside {
 		grid-column: 1 / span 4;
+	}
 	
 	.grid {
 		grid-template-columns: auto auto auto auto;
