@@ -46,6 +46,11 @@ video {
 	border-radius: 10px;
 }
 
+/* Style rule for box sizing applies to all elements */  
+* {
+	box-sizing: border-box; 
+}
+
 /* Style rules for mobile viewport */
 
 /* Hide tab-desk class */
